@@ -1,2 +1,0 @@
-B.zip filter=lfs diff=lfs merge=lfs -text
-chat.html filter=lfs diff=lfs merge=lfs -text
